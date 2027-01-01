@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Açaí 4 Corações — Cardápio Digital | Moreno/PE</title>
+<meta name="description" content="Açaí gourmet e picolé em Moreno/PE. Sabor que conquista! Delivery todos os dias das 14h às 22h. Monte seu pedido e envie direto no WhatsApp.">
+<meta property="og:title" content="Açaí 4 Corações — Sabor que conquista!">
+<meta property="og:description" content="Açaí gourmet, picolé e hambúrguer. Delivery todos os dias 14h–22h em Moreno/PE.">
+<meta property="og:image" content="logo.jpg">
+<meta property="og:type" content="website">
+<style>
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+:root{--roxo:#3b0a4f;--roxo2:#5b1478;--rosa:#e91e8c;--rosa2:#ff4fa3;--creme:#fff5fa;--txt:#2a0a38}
+html{scroll-behavior:smooth}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--creme);color:var(--txt);overflow-x:hidden;font-weight:600}
+:focus{outline:none}
+.topo{background:linear-gradient(160deg,var(--roxo) 0%,var(--roxo2) 55%,#8e1e7a 100%);color:#fff;padding:22px 18px 0;position:relative;overflow:hidden}
+.topo-in{max-width:640px;margin:0 auto;position:relative;z-index:2}
+.marca{display:flex;align-items:center;gap:14px}
+.marca img{width:76px;height:76px;border-radius:50%;object-fit:cover;border:3px solid var(--rosa2);box-shadow:0 8px 24px rgba(59,10,79,.55)}
+.marca h1{font-size:30px;font-weight:900;line-height:1.05;letter-spacing:-.5px}
+.marca h1 span{color:var(--rosa2)}
+.slogan{font-size:16px;font-weight:800;color:#ffd3ea;margin-top:2px}
+.selo-exemplo{position:absolute;top:14px;right:-34px;transform:rotate(35deg);background:var(--rosa);color:#fff;font-weight:900;font-size:13px;padding:6px 44px;letter-spacing:2px;box-shadow:0 6px 18px rgba(59,10,79,.5);z-index:3}
+.infos{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 18px}
+.info{background:rgba(255,255,255,.14);border:1.5px solid rgba(255,255,255,.35);border-radius:999px;padding:7px 13px;font-size:13.5px;font-weight:800;white-space:nowrap}
+.hero{max-width:640px;margin:0 auto;position:relative}
+.hero img{width:100%;height:300px;object-fit:cover;display:block;border-radius:22px 22px 0 0}
+.hero-txt{position:absolute;left:18px;bottom:16px;right:18px;color:#fff;font-size:27px;font-weight:900;line-height:1.12;text-shadow:0 3px 14px rgba(59,10,79,.85)}
+.hero-txt mark{background:var(--rosa);color:#fff;padding:0 8px;border-radius:8px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.faixa{background:var(--rosa);color:#fff;overflow:hidden;padding:9px 0;font-weight:900;font-size:14px;letter-spacing:1px}
+.faixa-in{display:flex;gap:34px;white-space:nowrap;animation:rola 18s linear infinite;width:max-content}
+@keyframes rola{to{transform:translateX(-50%)}}
+main{max-width:640px;margin:0 auto;padding:20px 18px 130px}
+h2{font-size:24px;font-weight:900;color:var(--roxo);margin:26px 0 4px}
+h2:first-child{margin-top:4px}
+.sub{color:#7a4a8f;font-size:14.5px;font-weight:700;margin-bottom:14px}
+.grade{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.card{background:#fff;border-radius:20px;overflow:hidden;box-shadow:0 10px 26px rgba(91,20,120,.16);display:flex;flex-direction:column}
+.card img{width:100%;height:150px;object-fit:cover;display:block}
+.card-corpo{padding:13px 14px 15px;display:flex;flex-direction:column;gap:5px;flex:1}
+.card h3{font-size:16.5px;font-weight:900;line-height:1.2}
+.card p{font-size:13px;color:#7a4a8f;font-weight:700;line-height:1.35;flex:1}
+.preco{font-size:14px;font-weight:900;color:var(--rosa)}
+.btn-add{background:linear-gradient(135deg,var(--rosa),var(--rosa2));color:#fff;border:0;border-radius:13px;padding:12px;font-size:15px;font-weight:900;cursor:pointer;white-space:nowrap;box-shadow:0 7px 18px rgba(233,30,140,.4);transition:transform .15s}
+.btn-add:active{transform:scale(.96)}
+.largo{grid-column:1/-1}
+.largo img{height:190px}
+.rodape{max-width:640px;margin:0 auto;padding:0 18px 150px;color:#7a4a8f;font-size:12.5px;font-weight:700;line-height:1.6}
+.sacola-btn{position:fixed;left:18px;right:18px;bottom:calc(16px + env(safe-area-inset-bottom));max-width:604px;margin:0 auto;background:linear-gradient(135deg,var(--roxo2),var(--rosa));color:#fff;border:0;border-radius:18px;padding:17px 20px;font-size:17px;font-weight:900;cursor:pointer;display:flex;justify-content:space-between;align-items:center;box-shadow:0 14px 34px rgba(59,10,79,.45);z-index:40;white-space:nowrap}
+.sacola-btn .qtd{background:#fff;color:var(--rosa);border-radius:999px;min-width:30px;height:30px;display:grid;place-items:center;font-size:15px;padding:0 8px}
+.voando{position:fixed;width:64px;height:64px;border-radius:16px;object-fit:cover;z-index:90;pointer-events:none;box-shadow:0 12px 28px rgba(59,10,79,.5);transition:all .75s cubic-bezier(.5,-.1,.3,1)}
+.fundo{position:fixed;inset:0;background:rgba(42,10,56,.55);z-index:50;opacity:0;pointer-events:none;transition:opacity .3s}
+.fundo.aberto{opacity:1;pointer-events:auto}
+.gaveta{position:fixed;left:0;right:0;bottom:0;max-height:92dvh;overflow-y:auto;background:var(--creme);border-radius:26px 26px 0 0;z-index:60;transform:translateY(105%);transition:transform .38s cubic-bezier(.3,.9,.3,1);padding:20px 18px calc(20px + env(safe-area-inset-bottom))}
+.gaveta.aberta{transform:none}
+.gaveta-in{max-width:604px;margin:0 auto}
+.gaveta h2{margin:0 0 14px;display:flex;justify-content:space-between;align-items:center}
+.fechar{background:#f3ddf2;border:0;width:38px;height:38px;border-radius:50%;font-size:18px;font-weight:900;color:var(--roxo);cursor:pointer}
+.item-sacola{display:flex;gap:12px;align-items:center;background:#fff;border-radius:16px;padding:10px;margin-bottom:10px;box-shadow:0 6px 18px rgba(91,20,120,.13)}
+.item-sacola img{width:56px;height:56px;border-radius:12px;object-fit:cover}
+.item-sacola .nome{flex:1;font-weight:900;font-size:15px;line-height:1.25}
+.item-sacola .nome small{display:block;color:var(--rosa);font-weight:900}
+.qtd-ctrl{display:flex;align-items:center;gap:8px}
+.qtd-ctrl button{width:32px;height:32px;border-radius:50%;border:0;background:var(--roxo2);color:#fff;font-size:17px;font-weight:900;cursor:pointer}
+.qtd-ctrl b{min-width:20px;text-align:center;font-size:16px}
+.remover{background:none;border:0;color:#b03a7a;font-weight:900;font-size:13px;cursor:pointer;padding:4px}
+.vazia{text-align:center;color:#7a4a8f;font-weight:800;padding:26px 0}
+label{display:block;font-size:13.5px;font-weight:900;color:var(--roxo);margin:14px 0 6px}
+input,textarea,select{width:100%;border:2px solid #ecd3f0;border-radius:13px;padding:13px;font-size:16px;font-weight:700;font-family:inherit;background:#fff;color:var(--txt)}
+input:focus,textarea:focus,select:focus{border-color:var(--rosa)}
+.linha2{display:grid;grid-template-columns:2fr 1fr;gap:10px}
+.pag{display:grid;grid-template-columns:1fr 1fr 1fr;gap:9px}
+.pag button{border:2px solid #ecd3f0;background:#fff;border-radius:13px;padding:13px 4px;font-size:15px;font-weight:900;cursor:pointer;color:var(--txt);white-space:nowrap}
+.pag button.sel{border-color:var(--rosa);background:#ffe3f1;color:var(--rosa)}
+.subtotal{display:flex;justify-content:space-between;font-size:16px;font-weight:900;margin:18px 0 4px;color:var(--roxo)}
+.limpar{background:none;border:0;color:#b03a7a;font-weight:900;cursor:pointer;font-size:14px;padding:6px 0}
+.enviar{width:100%;background:linear-gradient(135deg,#1eb85c,#25d366);color:#fff;border:0;border-radius:16px;padding:17px;font-size:17px;font-weight:900;cursor:pointer;margin-top:12px;white-space:nowrap;box-shadow:0 12px 28px rgba(30,184,92,.4)}
+.aviso{font-size:12.5px;color:#7a4a8f;font-weight:700;text-align:center;margin-top:10px}
+@media(max-width:380px){.grade{grid-template-columns:1fr}.marca h1{font-size:25px}}
+</style>
+</head>
+<body>
+<header class="topo">
+  <div class="selo-exemplo">EXEMPLO</div>
+  <div class="topo-in">
+    <div class="marca">
+      <img src="logo.jpg" alt="Logo Açaí 4 Corações">
+      <div>
+        <h1>Açaí <span>4 Corações</span></h1>
+        <div class="slogan">Sabor que conquista!</div>
+      </div>
+    </div>
+    <div class="infos">
+      <span class="info">🛵 Delivery em Moreno/PE</span>
+      <span class="info">🕑 Todos os dias 14h às 22h</span>
+      <span class="info">💜 Açaí gourmet &amp; picolé</span>
+    </div>
+  </div>
+  <div class="hero">
+    <img src="imgs/hero.jpg" alt="Açaí cremoso 4 Corações">
+    <div class="hero-txt">Qualidade e sabor <mark>em cada detalhe</mark></div>
+  </div>
+</header>
+<div class="faixa"><div class="faixa-in" id="faixa"></div></div>
+
+<main>
+  <h2>Garrafinhas 🍧</h2>
+  <p class="sub">Cremosidade em cada garrafinha, pra levar pra onde quiser.</p>
+  <div class="grade" id="grade-garrafa"></div>
+
+  <h2>Copos de açaí 💜</h2>
+  <p class="sub">Camadas de açaí com acompanhamentos caprichados.</p>
+  <div class="grade" id="grade-copo"></div>
+
+  <h2>Picolé &amp; hambúrguer 🍔</h2>
+  <p class="sub">Pra completar o pedido do seu jeito.</p>
+  <div class="grade" id="grade-mais"></div>
+</main>
+
+<footer class="rodape">
+  Açaí 4 Corações — Moreno/PE · Delivery todos os dias das 14h às 22h.<br>
+  Página de exemplo: itens e valores finais confirmados pela loja no WhatsApp. Pedidos sujeitos à disponibilidade do dia.
+</footer>
+
+<button class="sacola-btn" id="abrir-sacola" type="button">
+  <span>🛍️ Ver sacola</span><span class="qtd" id="qtd-total">0</span>
+</button>
+
+<div class="fundo" id="fundo"></div>
+<section class="gaveta" id="gaveta" aria-label="Sacola">
+  <div class="gaveta-in">
+    <h2>Sua sacola <button class="fechar" id="fechar" type="button">✕</button></h2>
+    <div id="itens-sacola"></div>
+    <button class="limpar" id="limpar" type="button">Limpar sacola</button>
+
+    <label for="nome">Seu nome</label>
+    <input id="nome" placeholder="Como te chamamos?" autocomplete="name">
+    <div class="linha2">
+      <div><label for="rua">Rua</label><input id="rua" placeholder="Rua / avenida"></div>
+      <div><label for="numero">Número</label><input id="numero" placeholder="Nº" inputmode="numeric"></div>
+    </div>
+    <label for="bairro">Bairro</label>
+    <input id="bairro" placeholder="Seu bairro em Moreno/PE">
+    <label for="referencia">Ponto de referência</label>
+    <input id="referencia" placeholder="Perto de onde? (opcional)">
+
+    <label>Forma de pagamento</label>
+    <div class="pag" id="pag">
+      <button type="button" data-pag="Pix" class="sel">Pix</button>
+      <button type="button" data-pag="Cartão">Cartão</button>
+      <button type="button" data-pag="Dinheiro">Dinheiro</button>
+    </div>
+    <div id="troco-wrap" style="display:none">
+      <label for="troco">Troco pra quanto?</label>
+      <input id="troco" placeholder="Ex.: R$ 50" inputmode="decimal">
+    </div>
+
+    <label for="obs">Observação</label>
+    <textarea id="obs" rows="2" placeholder="Algum capricho a mais? (opcional)"></textarea>
+
+    <div class="subtotal"><span>Total</span><span>a confirmar com a loja</span></div>
+    <button class="enviar" id="enviar" type="button">Enviar pedido no WhatsApp</button>
+    <p class="aviso">Você confirma os valores com a loja antes de pagar. 💜</p>
+  </div>
+</section>
+
+<script>
+const WHATS = "5581991348780";
+const ITENS = [
+  {id:"garrafa-morango", cat:"garrafa", nome:"Garrafinha Mousse de Morango", desc:"Açaí cremoso com mousse de morango, geladinha e pronta pra tomar.", img:"imgs/garrafa-morango.jpg"},
+  {id:"garrafa-acai", cat:"garrafa", nome:"Garrafinha de Açaí", desc:"Açaí batido bem cremoso com frutas, no ponto certo.", img:"imgs/garrafa-acai.jpg"},
+  {id:"copo-300", cat:"copo", nome:"Copo Tradicional 300ml", desc:"O clássico da casa: açaí cremoso com acompanhamentos.", img:"imgs/copo300.jpg"},
+  {id:"copo-gourmet", cat:"copo", nome:"Copo Gourmet", desc:"Camadas caprichadas com frutas e acompanhamentos especiais.", img:"imgs/copo-gourmet.jpg"},
+  {id:"picole", cat:"mais", nome:"Picolé Gourmet", desc:"Picolé cremoso de açaí, feito com capricho.", img:"imgs/picole.jpg"},
+  {id:"burger", cat:"mais", nome:"Hambúrguer", desc:"Hambúrguer suculento pra acompanhar seu açaí.", img:"imgs/burger.jpg"}
+];
+const sacola = new Map();
+let pagamento = "Pix";
+
+const faixaTxt = "💜 SABOR QUE CONQUISTA ✦ DELIVERY TODOS OS DIAS 14H–22H ✦ MORENO/PE ✦ ";
+document.getElementById("faixa").innerHTML = "<span>"+faixaTxt.repeat(3)+"</span><span>"+faixaTxt.repeat(3)+"</span>";
+
+function montarGrade(cat, elId){
+  const el = document.getElementById(elId);
+  ITENS.filter(i=>i.cat===cat).forEach(item=>{
+    const card = document.createElement("article");
+    card.className = "card";
+    card.innerHTML = '<img src="'+item.img+'" alt="'+item.nome+'"><div class="card-corpo"><h3>'+item.nome+'</h3><p>'+item.desc+'</p><div class="preco">Valor a confirmar</div><button class="btn-add" type="button">Adicionar +</button></div>';
+    card.querySelector(".btn-add").addEventListener("click", ev=>adicionar(item, card.querySelector("img"), ev));
+    el.appendChild(card);
+  });
+}
+montarGrade("garrafa","grade-garrafa");
+montarGrade("copo","grade-copo");
+montarGrade("mais","grade-mais");
+
+function adicionar(item, imgEl){
+  sacola.set(item.id, (sacola.get(item.id)||0)+1);
+  atualizarQtd();
+  voar(imgEl);
+}
+function voar(imgEl){
+  const destino = document.getElementById("abrir-sacola").getBoundingClientRect();
+  const origem = imgEl.getBoundingClientRect();
+  const clone = document.createElement("img");
+  clone.src = imgEl.src; clone.className = "voando";
+  clone.style.left = origem.left+"px"; clone.style.top = origem.top+"px";
+  clone.style.width = origem.width+"px"; clone.style.height = origem.height+"px";
+  document.body.appendChild(clone);
+  requestAnimationFrame(()=>requestAnimationFrame(()=>{
+    clone.style.left = (destino.left+destino.width/2-26)+"px";
+    clone.style.top = (destino.top+destino.height/2-26)+"px";
+    clone.style.width = "52px"; clone.style.height = "52px";
+    clone.style.borderRadius = "50%"; clone.style.opacity = ".25";
+    clone.style.transform = "rotate(14deg)";
+  }));
+  setTimeout(()=>clone.remove(), 800);
+}
+function atualizarQtd(){
+  let total = 0; sacola.forEach(q=>total+=q);
+  document.getElementById("qtd-total").textContent = total;
+}
+function renderSacola(){
+  const box = document.getElementById("itens-sacola");
+  if(!sacola.size){ box.innerHTML = '<div class="vazia">Sua sacola tá vazia 💜<br>Escolhe um açaí aí em cima!</div>'; return; }
+  box.innerHTML = "";
+  sacola.forEach((qtd,id)=>{
+    const item = ITENS.find(i=>i.id===id);
+    const linha = document.createElement("div");
+    linha.className = "item-sacola";
+    linha.innerHTML = '<img src="'+item.img+'" alt=""><div class="nome">'+item.nome+'<small>valor a confirmar</small></div>'+
+      '<div class="qtd-ctrl"><button type="button" data-a="menos">−</button><b>'+qtd+'</b><button type="button" data-a="mais">+</button></div>'+
+      '<button class="remover" type="button">remover</button>';
+    linha.querySelector('[data-a="mais"]').onclick = ()=>{ sacola.set(id,qtd+1); atualizarQtd(); renderSacola(); };
+    linha.querySelector('[data-a="menos"]').onclick = ()=>{ qtd>1 ? sacola.set(id,qtd-1) : sacola.delete(id); atualizarQtd(); renderSacola(); };
+    linha.querySelector(".remover").onclick = ()=>{ sacola.delete(id); atualizarQtd(); renderSacola(); };
+    box.appendChild(linha);
+  });
+}
+const gaveta = document.getElementById("gaveta"), fundo = document.getElementById("fundo");
+function abrirSacola(){ renderSacola(); gaveta.classList.add("aberta"); fundo.classList.add("aberto"); }
+function fecharSacola(){ gaveta.classList.remove("aberta"); fundo.classList.remove("aberto"); }
+document.getElementById("abrir-sacola").onclick = abrirSacola;
+document.getElementById("fechar").onclick = fecharSacola;
+fundo.onclick = fecharSacola;
+document.getElementById("limpar").onclick = ()=>{ sacola.clear(); atualizarQtd(); renderSacola(); };
+
+document.querySelectorAll("#pag button").forEach(b=>{
+  b.onclick = ()=>{
+    document.querySelectorAll("#pag button").forEach(x=>x.classList.remove("sel"));
+    b.classList.add("sel"); pagamento = b.dataset.pag;
+    document.getElementById("troco-wrap").style.display = pagamento==="Dinheiro" ? "block" : "none";
+  };
+});
+
+document.getElementById("enviar").onclick = ()=>{
+  if(!sacola.size){ alert("Sua sacola tá vazia 💜 Escolhe um item primeiro!"); return; }
+  const v = id => document.getElementById(id).value.trim();
+  let msg = "Olá, Açaí 4 Corações! 💜 Quero fazer um pedido:\n\n";
+  sacola.forEach((qtd,id)=>{ msg += "• "+qtd+"x "+ITENS.find(i=>i.id===id).nome+"\n"; });
+  msg += "\nNome: "+(v("nome")||"-");
+  msg += "\nEndereço: "+(v("rua")||"-")+", "+(v("numero")||"-")+" — "+(v("bairro")||"-")+", Moreno/PE";
+  if(v("referencia")) msg += "\nReferência: "+v("referencia");
+  msg += "\nPagamento: "+pagamento;
+  if(pagamento==="Dinheiro" && v("troco")) msg += " (troco pra "+v("troco")+")";
+  if(v("obs")) msg += "\nObservação: "+v("obs");
+  window.open("https://wa.me/"+WHATS+"?text="+encodeURIComponent(msg), "_blank");
+};
+</script>
+</body>
+</html>
